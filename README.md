@@ -1,12 +1,10 @@
 <img src="banner.svg" alt="Erick Passetti, backend and automation engineer" width="100%">
 
-I'm a software engineer in São Paulo. At [Saúde Bliss](https://github.com/saudebliss) I build and run robots that work inside health insurers' portals, with TypeScript, Python and AWS.
+Hey, I'm Erick 👋
 
-I like problems where the system I depend on keeps changing under me: third-party portals, flaky networks, selectors that move overnight. My approach:
+I'm a software engineer from São Paulo. At [Saúde Bliss](https://github.com/saudebliss) I build robots that work inside health insurance portals. After hours I make mods, bots and apps, mostly because I wanted them to exist.
 
-- **Make failures visible first.** Logs, traces and metrics before anything clever.
-- **Then make them boring.** Retries, idempotency and clear runbooks.
-- **Never trust the input.** If a value looks wrong, stop it before it reaches anyone.
+Have a look around, and if you want to know more about me, just say hi.
 
 ## Things I build for fun
 
@@ -17,7 +15,7 @@ I like problems where the system I depend on keeps changing under me: third-part
 <h3>Legado Binário</h3>
 A Minecraft mod where you don't build the factory, you program it. It has its own Python-like language, a code editor with a debugger inside the game, and robots that run what you write.
 <br><br>
-<code>Java</code> <code>Language design</code> <code>Gradle</code>
+<code>Java</code> <code>Python</code> <code>Language design</code> <code>Gradle</code>
 </td>
 <td width="50%" valign="top">
 <img src="assets/book-finds.svg" alt="Price history showing which book discounts are real" width="100%">
@@ -31,7 +29,7 @@ A bot that works out whether a book discount is real. It keeps its own price his
 <td width="50%" valign="top">
 <img src="assets/library-star.svg" alt="A book being dragged up to the S tier" width="100%">
 <h3>Library Star</h3>
-An offline-first reading tracker for Android and Windows, with Kindle highlights, tier-list shelves and a yearly recap. I made it because I wanted one.
+An offline-first reading tracker for Android and Windows, with Kindle highlights, tier-list shelves and a yearly recap. AI book reviews are on the way. I made it because I wanted one.
 <br><br>
 <code>TypeScript</code> <code>Next.js</code> <code>Capacitor</code> <code>Tauri</code>
 </td>
