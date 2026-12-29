@@ -1,4 +1,4 @@
-# Erick Passetti
+<img src="banner.svg" alt="Erick Passetti, backend and automation engineer" width="100%">
 
 Software engineer in São Paulo, working on backend and automation with TypeScript, Python and AWS.
 
