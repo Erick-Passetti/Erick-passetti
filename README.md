@@ -36,7 +36,7 @@ An offline-first reading tracker for Android and Windows, with Kindle highlights
 <td width="50%" valign="top">
 <img src="assets/tender-radar.svg" alt="A radar finding tenders and scoring them" width="100%">
 <h3><a href="https://github.com/Erick-Passetti/radar-bidding">Public Tender Radar</a></h3>
-Collects Brazilian public tenders from several portals and scores how well each one fits a company, using weighted rules you can read and explain.
+Collects public tenders from Brazil's national procurement portal and scores how well each one fits a company, using weighted rules you can read and explain.
 <br><br>
 <code>Python</code> <code>FastAPI</code> <code>React</code> <code>MySQL</code>
 </td>
